@@ -15,10 +15,14 @@ Let us walk through the configurations required to have the OpenDSS application 
     `DOScmd /k 'FilePath' `
 
 **Step 3**: Register the OpenDSS Com server using the following steps.
+
             ### Registering OpenDSS Com Server.
+
             1. Open a CMD (command prompt /DOS window), change the directory to the OpenDSS installation 
                directory then  type: 
                `Regsvr32 OpenDSSEngine.DLL`
+
             2. Confirm that the Com server shows up in the windows registry by searching "OpenDSSEngine.DSS" in 
                the registry
+
 With that, you are done and can go ahead to run the application.
