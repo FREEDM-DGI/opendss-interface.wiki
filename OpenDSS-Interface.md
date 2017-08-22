@@ -7,6 +7,8 @@ python 2.5.X
 # Configuration Options
 * In the config/rtds.xml file, we need to add the adapter tags for both the openDSS application and DGI.
  here is an example.
+
+
  `<adapter type = "dgi" port = "1888"> //DGI adapter
         <state>
             <entry index = "1">
@@ -36,10 +38,10 @@ python 2.5.X
         </command>
     </adapter>`
 
+
 * Then go through the process of adding a new adapter as specified by the FREEDM-DGI documentation.
   [Link to how to create new adapter](http://freedm.readthedocs.io/en/2.0.1/devices/new_adapter.html?highlight=new%20adapter)  
-* For configuration required on the windows machine, here is a small tutorial
-  *insert link here*
+* For configuration required on the windows machine, here is a small tutorial: [https://github.com/FREEDM-DGI/opendss-interface/wiki/OpenDSS-windows-Configuration.](OpenDSS Windows Config)
 
 # How to Run
 1. After all the configuration is done, build and run the openDSS interface.
@@ -59,8 +61,9 @@ python 2.5.X
     vi.  When the OpenDSS application runs again, the new commands are loaded as a new set of settings.
 
 # OpenDSS interface breakDown.
-  ## OpenDSS Adapter.
-     This adapter basically communicates with the Python socket created by the python script. Using a Unix socket on the port set in the rtds.xml file, the adapter receives data from and sends commands to the python socket. Code for to implement this adapter is in the COpendssAdapter.cpp.
+
+## OpenDSS Adapter.
+This adapter basically communicates with the Python socket created by the python script. Using a Unix socket on the port set in the rtds.xml file, the adapter receives data from and sends commands to the python socket. Code for to implement this adapter is in the COpendssAdapter.cpp.
 Here is the function breakdown of the COpendssAdapter.cpp file.
    1.  **COpenDSSAdapter(port,xml tree ):** constructs a simulation adapter instance.
    2.  **virtual void HandleConnection():** handles the accepted socket connection.
@@ -68,8 +71,8 @@ Here is the function breakdown of the COpendssAdapter.cpp file.
    4.  ** void GetExternalCommand():** writes the command table data to the socket.
    5.  **static std::string GetData():** gets saved commands
 
-  ## DgiAdapter.
-     This adapter communicates to the DGI. Using a Unix socket on the port set in the rtds.xml file, the adapter receives commands from and sends data to the DGI. Code for to implement this adapter is in the CDgiAdapter.cpp.
+## DgiAdapter.
+This adapter communicates to the DGI. Using a Unix socket on the port set in the rtds.xml file, the adapter receives commands from and sends data to the DGI. Code for to implement this adapter is in the CDgiAdapter.cpp.
 Here is a function breakdown of the CDgiAdapter.cpp file.
    1.  **CDgiAdapter(port,xml tree ):** constructs a simulation adapter instance.
    2.  **virtual void HandleConnection():** handles the accepted socket connection.
@@ -78,11 +81,15 @@ Here is a function breakdown of the CDgiAdapter.cpp file.
    5.  **static std::string GetData():** gets saved commands.
 
 Important Links;
- OpenDSS application configurations: [OpenDSS app config](...)
- Editing python script: [python template tutorial.](...)
- DGI openDSS adapter set up: [DGI set up](...)
+OpenDSS application configurations: [OpenDSS app config](https://github.com/FREEDM-DGI/opendss-interface/wiki/OpenDSS-windows-Configuration.)
+
+Editing python script: [python template tutorial.](...)
+
+DGI openDSS adapter set up: [DGI set up](...)
 
 ### If you have any questions, comments or edit suggestions, Here are some emails: 
- Ceasar: jaq49@mst.edu
- Manish: mjkhf@mst.edu
- Dr Bruce McMillin: ff@mst.edu
+Ceasar: jaq49@mst.edu
+
+Manish Jaisinghani: mjkhf@mst.edu
+
+Dr Bruce McMillin: ff@mst.edu
