@@ -3,23 +3,34 @@ Any required changes have to be implemented in the 'update function'.
 
 Here is what the 'update function' looks like:
 
-
+`
 `def update(str):`
+
 	`dssObj = win32com.client.Dispatch("OpenDSSEngine.DSS")`
+
        	`print('loaded....')`
+
 	`dssCircuit = dssObj.ActiveCircuit`
+
 	`#dssBus = dssCircuit.ActiveBus`
+
 	`dssBus = str.split(',')[0].split(':')[1]`
+
 	`BusNode = str.split(',')[1].split(':')[1]`
+
 	`#dssCircuit.Loads.Name = loadName.split('.')[1]`
+
 	`#oldkvar = dssCircuit.Loads.kvar`
+
 	`dssCircuit.Loads.kvar = float(str.split(',')[2].split(':')[1])`
-	`print('updated....')`
+
+	`print('updated....')` 
+`
 
 This function writes new settings to the OpenDss Com server in the windows registry that in turn updates the OpenDSS application on its next run.
 
 To fully understand how to make changes to the update function, Please look at the "Python-to-OpenDSS interface pdf" provided by EPRI (Electric Power Research Institute). EPRI developed the OpenDSS application. 
-Link to ERPI python-to-OpenDSS Interface Tutorial Document: [https://github.com/FREEDM-DGI/opendss-interface/blob/master/Python-to-OpenDSS%20Control%20Interface.pdf](Python-to-OpenDSS interface commands document.)
+Link to ERPI python-to-OpenDSS Interface Tutorial Document: [Python-to-OpenDSS interface commands document.](https://github.com/FREEDM-DGI/opendss-interface/blob/master/Python-to-OpenDSS%20Control%20Interface.pdf)
 
 Hope this tutorial helps. For any other questions, here are some people to bug!
 
