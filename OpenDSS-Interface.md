@@ -51,7 +51,7 @@ python 2.5.X
       Link to python script : [Python script File.](https://github.com/FREEDM-DGI/opendss-interface/tree/master/opendss)
 
 
- To make changes to the python file to better fit your energy needs, here is a small tutorial: [Python script Howto Editing Tutorial](https://github.com/FREEDM-DGI/opendss-interface/wiki/Python-script-Edit-Tutorial.)
+      To make changes to the python file to better fit your energy needs, here is a small tutorial: [Python script Howto Editing Tutorial](https://github.com/FREEDM-DGI/opendss-interface/wiki/Python-script-Edit-Tutorial.)
  
 
 3. When both the openDSS interface and python script are running successfully, go ahead and run the DGI too.
