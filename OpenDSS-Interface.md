@@ -11,32 +11,59 @@ python 2.5.X
 
 
  `<adapter type = "dgi" port = "1888"> //DGI adapter
+
         <state>
+
             <entry index = "1">
+
                 <device>SST1</device>
+
                 <signal>gateway</signal>
+
             </entry>
+
         </state>
+
         <command>
+
             <entry index = "1">
+
                 <device>SST1</device>
+
                 <signal>gateway</signal>
+
             </entry>
+
         </command>
+
     </adapter>
+
     <adapter type = "opendss" port = "1887"> //opendss adapter
+
         <state>
+
             <entry index = "1">
+
                 <device>SST1</device>
+
                 <signal>gateway</signal>
+
             </entry>
+
         </state>
+
         <command>
+
             <entry index = "1">
+
                 <device>SST1</device>
+
                 <signal>gateway</signal>
+
             </entry>
+
         </command>
+
     </adapter>`
 
 
@@ -89,7 +116,7 @@ Here is a function breakdown of the CDgiAdapter.cpp file.
 Important Links;
 OpenDSS application configurations: [OpenDSS app config](https://github.com/FREEDM-DGI/opendss-interface/wiki/OpenDSS-windows-Configuration.)
 
-Editing python script: [python template tutorial.](...)
+Editing python script: [Python template tutorial.](https://github.com/FREEDM-DGI/opendss-interface/wiki/Python-script-Edit-Tutorial.)
 
 DGI openDSS adapter set up: [DGI set up](...)
 
