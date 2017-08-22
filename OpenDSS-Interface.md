@@ -46,9 +46,14 @@ python 2.5.X
 # How to Run
 1. After all the configuration is done, build and run the openDSS interface.
 2. Then run the OpenDSS application that loads the python script to the windows Command prompt. This script is to be placed on the same windows machine as the OpenDSS application.
- Link to python script : [Python script File.](https://github.com/FREEDM-DGI/opendss-interface/tree/master/opendss)
- To make changes to the python file to better fit your energy needs, here is a small tutorial
- *insert link here*
+
+
+      Link to python script : [Python script File.](https://github.com/FREEDM-DGI/opendss-interface/tree/master/opendss)
+
+
+ To make changes to the python file to better fit your energy needs, here is a small tutorial: [Python script Howto Editing Tutorial](https://github.com/FREEDM-DGI/opendss-interface/wiki/Python-script-Edit-Tutorial.)
+ 
+
 3. When both the openDSS interface and python script are running successfully, go ahead and run the DGI too.
 4. A successful run includes the following events;
     i.   The OpenDSS application runs and outputs a CSV data file that is parsed by the Python script.
