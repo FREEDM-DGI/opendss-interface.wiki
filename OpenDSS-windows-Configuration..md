@@ -10,6 +10,7 @@ Let us walk through the configurations required to have the OpenDSS application 
 
 **Step 2**: Add the lines below to the HIL7NodesSystem.dss script that generate the CSV data file then call the command prompt and run the python script.  
 `    Export Voltages `
+
     `DOScmd /k 'FilePath' `
 
 **Step 3**: Register the OpenDSS Com server using the following steps.
