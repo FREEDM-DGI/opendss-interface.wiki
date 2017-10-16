@@ -6,13 +6,13 @@ Let us walk through the configurations required to have the OpenDSS application 
 1. Windows OS 7/8/10.
 2. Python 2.5.x or higher.
 
-**Step 1**: Download and set up the OpenDSS windows Application. Here is a link to the OpenDSS download: [https://sourceforge.net/projects/electricdss/files/](OpenDSS download)
+**Step 1**: Download and set up the OpenDSS windows Application. Here is a link to the OpenDSS download: [][OpenDSS donwload](https://sourceforge.net/projects/electricdss/files/)
 
 **Step 2**: Add the lines below to the HIL7NodesSystem.dss script that generate the CSV data file then call the command prompt and run the python script.  
  
     `Export Voltages `
 
-    `DOScmd /k 'FilePath' `
+    `DOScmd /k 'FilePath to the python script that gets CSV data' `
 
 **Step 3**: Register the OpenDSS Com server using the following steps.
 
