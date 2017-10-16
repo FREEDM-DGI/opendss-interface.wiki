@@ -6,7 +6,7 @@ Let us walk through the configurations required to have the OpenDSS application 
 1. Windows OS 7/8/10.
 2. Python 2.5.x or higher.
 
-**Step 1**: Download and set up the OpenDSS windows Application. Here is a link to the OpenDSS download: [][OpenDSS donwload](https://sourceforge.net/projects/electricdss/files/)
+**Step 1**: Download and set up the OpenDSS windows Application. Here is a link to the OpenDSS download: [OpenDSS donwload](https://sourceforge.net/projects/electricdss/files/)
 
 **Step 2**: Add the lines below to the HIL7NodesSystem.dss script that generate the CSV data file then call the command prompt and run the python script.  
  
