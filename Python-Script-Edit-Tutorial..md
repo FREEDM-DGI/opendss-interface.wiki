@@ -1,10 +1,10 @@
 The Python script is written to be a template that can be edited to fit any specific openDSS needs.
 Any required changes have to be implemented in the 'update function'.
 
-Here is what the 'update function' looks like:
+Here is what the 'update OpenDSS Engine function' looks like:
 
   
-     `def update(str):`
+     `def updateOpenDSSEngine(str):`
 
 	`dssObj = win32com.client.Dispatch("OpenDSSEngine.DSS")`
 
@@ -29,7 +29,15 @@ Here is what the 'update function' looks like:
 
 This function writes new settings to the OpenDss Com server in the windows registry that in turn updates the OpenDSS application on its next run.
 
-To fully understand how to make changes to the update function, Please look at the "Python-to-OpenDSS interface pdf" provided by EPRI (Electric Power Research Institute). EPRI developed the OpenDSS application. 
+### ALTERNATIVELY
+One could directly write to the HIL7NodeSystem.dss then load it to the openDSS application. The new python script(posted 10/16/2017) has this function added to it.
+
+
+    `def updateHIL7NodeSystem(str):
+	   with open('C:\Program Files\OpenDSS\HILTestBed\HIL7NodesSystem.dss', 'a') as file:
+		file.write(str)` 
+
+To fully understand how to make changes to the update functions, Please look at the "Python-to-OpenDSS interface pdf" provided by EPRI (Electric Power Research Institute). EPRI developed the OpenDSS application. 
 
 Link to ERPI python-to-OpenDSS Interface Tutorial Document: [Python-to-OpenDSS interface commands document.](https://github.com/FREEDM-DGI/opendss-interface/blob/master/Python-to-OpenDSS%20Control%20Interface.pdf)
 
