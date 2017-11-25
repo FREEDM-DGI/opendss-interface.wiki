@@ -3,7 +3,7 @@ To have communication between the DGI and the OpenDss application, we need an in
 # System Requirements
 Linux OS.
 
-python 2.5.X
+python 2.7.X
 
 # Configuration Options
 * In the config/rtds.xml file, we need to add the adapter tags for both the openDSS application and DGI.
