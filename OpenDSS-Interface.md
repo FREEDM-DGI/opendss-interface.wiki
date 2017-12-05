@@ -78,7 +78,7 @@ python 2.7.X
 
       Link to python script : [Python script File.](https://github.com/FREEDM-DGI/opendss-interface/tree/master/opendss)
 
-      How to run python script: `python psocket.py host_address`
+      How to run python script: `python psocket.py <host_address>`
 
       To make changes to the python file to better fit your energy needs, here is a small tutorial: [Python script Howto Editing Tutorial](https://github.com/FREEDM-DGI/opendss-interface/wiki/Python-script-Edit-Tutorial.)
  
