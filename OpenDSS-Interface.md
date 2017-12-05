@@ -10,8 +10,8 @@ python 2.7.X
  here is an example.
 
 
- `
-       <adapter type = "dgi" port = "1888"> //DGI adapter
+ `//DGI adapter
+       <adapter type = "dgi" port = "1888"> 
 
         <state>
 
