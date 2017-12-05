@@ -11,7 +11,7 @@ python 2.7.X
 
 
  //DGI adapter
-      ` <adapter type = "dgi" port = "1888"> 
+    `<adapter type = "dgi" port = "1888"> 
 
         <state>
 
