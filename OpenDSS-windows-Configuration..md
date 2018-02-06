@@ -5,6 +5,8 @@ Let us walk through the configurations required to have the OpenDSS application 
 ## Requirements.
 1. Windows OS 7/8/10.
 2. Python 2.5.x or higher.
+3. Use 32-bit version of OpenDSS.
+4. Install library pypiwin32.
 
 **Step 1**: Download and set up the OpenDSS windows Application. Here is a link to the OpenDSS download: [OpenDSS donwload](https://sourceforge.net/projects/electricdss/files/)
 
@@ -18,7 +20,7 @@ Let us walk through the configurations required to have the OpenDSS application 
 
 ### Registering OpenDSS Com Server.
 
-1. Open a CMD (command prompt /DOS window), change the directory to the OpenDSS installation directory then  type: 
+1. Open a CMD (command prompt /DOS window), change the directory to the 32 bit OpenDSS installation directory then  type: 
 
      `Regsvr32 OpenDSSEngine.DLL`
 
