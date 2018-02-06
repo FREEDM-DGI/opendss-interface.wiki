@@ -24,10 +24,12 @@ Here is what the 'update OpenDSS Engine function' looks like:
 
 	`dssCircuit.Loads.kvar = float(str.split(',')[2].split(':')[1])`
 
+        `dssObj.Text.command = "compile 'path_to_opendss_script'"`
+
 	`print('updated....')` 
 
 
-This function writes new settings to the OpenDss Com server in the windows registry that in turn updates the OpenDSS application on its next run.
+This function writes new settings to the OpenDss Com server in the windows registry that in turn updates the OpenDSS application on its next run. Make sure to use double backward slash(\\) for specifying file path to avoid unicode errors. Example: dssObj.Text.command = "compile 'C:\\Users\\user_name\\Downloads\\test.dss'"
 
 ### ALTERNATIVELY
 One could directly write to the HIL7NodeSystem.dss then load it to the openDSS application. The new python script(posted 10/16/2017) has this function added to it.
