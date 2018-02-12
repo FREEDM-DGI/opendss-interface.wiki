@@ -14,7 +14,7 @@ Let us walk through the configurations required to have the OpenDSS application 
  
     `Export Voltages `
 
-    `DOScmd /k 'FilePath to the python script that gets CSV data' `
+    `DOScmd /k python "FilePath to the python script that gets CSV data" `
 
 **Step 3**: Register the OpenDSS Com server using the following steps.
 
