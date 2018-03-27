@@ -4,7 +4,7 @@ Let us walk through the configurations required to have the OpenDSS application 
 
 ## Requirements.
 1. Windows OS 7/8/10.
-2. Python 2.5.x or higher.
+2. Python 2.7.x.
 3. Use 32-bit version of OpenDSS.
 4. Install library pypiwin32.
 
